@@ -1,0 +1,42 @@
+body {
+    background-color: #222;
+}
+
+.cardList {
+    display: flex;
+    width: 90%;
+    flex-wrap: wrap;
+    gap: 30px;
+    list-style: none;
+}
+
+.card {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border-radius: 25px;
+    background-color: #444;
+    padding: 10px;
+}
+
+.name {
+    margin-top: 35px;
+    font-size: 20px;
+}
+.text {
+    font-size: 18px;
+}
+.buttonEdit {
+    position: absolute;
+    right: 15%;
+    top: 5%;
+    border-radius: 5px;
+    background-color: #666;
+}
+.buttonClose {
+    position: absolute;
+    right: 5%;
+    top: 5%;
+    border-radius: 50%;
+    background-color: #666;
+}
